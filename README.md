@@ -12,7 +12,6 @@
 Desde el realm de ds-2026 (en keycloack) usar estos usuarios:
 
 | Usuario | Contraseña | Perfil |
-
 | `m3-driver` | `m3-driver-123` | Conductor |
 | `m3-operator` | `m3-operator-123` | Operador |
 
