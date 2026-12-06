@@ -1,13 +1,13 @@
 ●Para iniciar la aplicación:
 
--Tener Docker Desktop abierto (Tener Activada virtualización y WSL instalado previamente).
--Abrir una terminal en el repositorio local y escribir el comando: docker compose up --build
--Una vez levantada la aplicación, abrir en el navegador: http://localhost:3003
+1. Tener Docker Desktop abierto (Tener Activada virtualización y WSL instalado previamente).
+2. Abrir una terminal en el repositorio local y escribir el comando: docker compose up --build
+3. Una vez levantada la aplicación, abrir en el navegador: http://localhost:3003
 
 ●Para cerrar la aplicación:
 
--Para cerrar la aplicación con el contenedor, en la misma terminal poner: docker compose down
--Para cerrar la aplicación con el contenedor y eliminar datos de la base de datos usar: docker compose down -v
+1. Para cerrar la aplicación con el contenedor, en la misma terminal poner: docker compose down
+2. Para cerrar la aplicación con el contenedor y eliminar datos de la base de datos usar: docker compose down -v
 
 Desde el realm de ds-2026 (en keycloack) usar estos usuarios:
 
